@@ -1,0 +1,4 @@
+# File unggahan tidak boleh dieksekusi sebagai skrip.
+<FilesMatch "\.(?i:php|phtml|phar|pl|py|cgi)$">
+    Require all denied
+</FilesMatch>

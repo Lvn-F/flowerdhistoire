@@ -1,0 +1,26 @@
+# Environment & Secrets
+.env
+
+# Composer & Frontend Dependencies
+/vendor/
+/node_modules/
+
+# CodeIgniter Runtime & Writable Data
+/writable/cache/*
+!/writable/cache/index.html
+/writable/logs/*
+!/writable/logs/index.html
+/writable/session/*
+!/writable/session/index.html
+/writable/uploads/*
+!/writable/uploads/index.html
+/writable/debugbar/*
+!/writable/debugbar/index.html
+
+/build/
+.phpunit.result.cache
+
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
